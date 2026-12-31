@@ -1,6 +1,6 @@
 # Samuel Martin Frias
 
-I build trading and portfolio management systems in London. Outside work, I like making software that has to keep working without a network connection.
+I build trading and portfolio management systems in London. Outside work, I enjoy cooking, and lately spent a bunch of time on these projects: 
 
 - **[Paced](https://github.com/samumartinf/paced)** — an offline-first habit and task manager for mobile, desktop and web. [Try it](https://paced.app) or run your own backend.
 - **[CataBox](https://github.com/samumartinf/catabox)** — a story player I’m building for my niece. An ESP32 reads a figurine’s NFC tag and plays the matching story from a microSD card.
